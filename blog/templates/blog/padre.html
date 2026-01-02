@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Mi Blog</title>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'inicio' %}">Inicio</a> | 
+        <a href="{% url 'formularios' %}">Formularios</a> | 
+        <a href="{% url 'busqueda' %}">Buscar Articulo</a>
+    </nav>
+    <hr>
+    {% block contenido %}{% endblock %}
+</body>
+</html>

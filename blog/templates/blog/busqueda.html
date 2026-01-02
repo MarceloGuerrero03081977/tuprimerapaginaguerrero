@@ -1,0 +1,10 @@
+{% extends "blog/padre.html" %}
+{% block contenido %}
+    <form action="{% url 'busqueda' %}" method="GET">
+        <input type="text" name="titulo" placeholder="Nombre del articulo">
+        <button type="submit">Buscar</button>
+    </form>
+    {% for a in articulos %}
+        <p>Encontrado: {{ a.titulo }} - {{ a.fecha }}</p>
+    {% endfor %}
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "blog/padre.html" %}
+{% block contenido %}
+    <h2>Cargar Datos</h2>
+    <form method="POST">{% csrf_token %}{{f_autor.as_p}}<button name="btnAutor">Guardar Autor</button></form>
+    <hr>
+    <form method="POST">{% csrf_token %}{{f_articulo.as_p}}<button name="btnArticulo">Guardar Articulo</button></form>
+    <hr>
+    <form method="POST">{% csrf_token %}{{f_seccion.as_p}}<button name="btnSeccion">Guardar Seccion</button></form>
+{% endblock %}
